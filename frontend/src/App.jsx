@@ -6,7 +6,7 @@ const App = () => {
 
   
   function getCard(){
-  axios.get("http://localhost:3000/api/card")
+  axios.get("https://backend-day9-0.onrender.com/api/card")
   .then((res)=>{
     setCard(res.data.card)
   }).catch(err=>{
@@ -37,7 +37,7 @@ const App = () => {
   }
       
  
-  axios.post("http://localhost:3000/api/card",{
+  axios.post("https://backend-day9-0.onrender.com/api/card",{
        name: name.value,
        age: age.value,
        gender: gender.value,
@@ -77,7 +77,7 @@ function updateHandling(updateId){
   }
       
   console.log(updateId)
-  axios.patch("http://localhost:3000/api/card/"+updateId,
+  axios.patch("https://backend-day9-0.onrender.com/api/card/"+updateId,
   {name:newName}
 )
 .then((res)=>{
